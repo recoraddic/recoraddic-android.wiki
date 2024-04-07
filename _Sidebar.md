@@ -1,4 +1,4 @@
-# [recoraddic-android](https://github.com/recoraddic/recoraddic-android/wiki)
+# [recoraddic](https://github.com/recoraddic/recoraddic-android/wiki)
 
 ## 🎯 프로젝트 규칙
 
