@@ -6,6 +6,8 @@
 
 ## 💻 프로젝트 기획
 
+- [🎨 피그마](https://www.figma.com/file/bZh1dEPYl4B4XrPdHTouYP/recoraddic?type=design&node-id=0%3A1&mode=design&t=sM5g1lTwt5gtpBKj-1)
+
 ## 📚 회의록
 
 -[📝 04/01](4월-1일)
