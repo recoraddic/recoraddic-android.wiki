@@ -8,7 +8,10 @@
 
 - [🎨 피그마](https://www.figma.com/file/bZh1dEPYl4B4XrPdHTouYP/recoraddic?type=design&node-id=0%3A1&mode=design&t=sM5g1lTwt5gtpBKj-1)
 
+## 🚀 프로젝트 피드백
+
+- [💦 프로젝트 제안 발표](프로젝트-제안-발표)
+
 ## 📚 회의록
 
 - [📝 04/01](4월-1일)
-- [💦 프로젝트 제안 발표](프로젝트-제안-발표)
